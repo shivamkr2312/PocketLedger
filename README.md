@@ -119,4 +119,4 @@ The next step I want to explore is an opt-in Android companion that turns paymen
 
 ## Project note
 
-I built PocketLedger as a learning and portfolio project with AI assistance for implementation, debugging, testing and documentation. I chose the features and tested the sign-in flows locally before release.
+I developed PocketLedger as a hands-on portfolio project, shaping its features and user experience, configuring Firebase and Cloudflare, and testing the application before release. I used AI tools to assist with implementation and debugging.
